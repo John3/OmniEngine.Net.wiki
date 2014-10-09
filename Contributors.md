@@ -9,3 +9,4 @@ OMNI was written by a group of people and has many people contributing and other
 * Khalil Hajlaoui for doing some of the dirtiest jobs 
 * Lukas Joergensen
 * Josh Leeming
+* Jesse Allen
