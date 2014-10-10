@@ -4,9 +4,10 @@ OMNI was written by a group of people and has many people contributing and other
 
 * GG boys for starting this off 
 * Vince Gee who took this monster as a personal challenge
-* Dusan Jocic for helping with graphics
+* Dusan Jocic - graphic layer
 * Aswin Shrestha for learning the UI side better than anyone!
 * Khalil Hajlaoui for doing some of the dirtiest jobs 
 * Lukas Joergensen
 * Josh Leeming
 * Jesse Allen
+* Daniel Buckmaster - Walkabout
